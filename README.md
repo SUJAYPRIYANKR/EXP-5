@@ -2,7 +2,7 @@
 
 | **Name:** |SUJAY PRIYAN KR | **Reg. No.:** |26016948 |
 |---|---|---|---|
-| **Date:** |5/12/2026 | **Batch / Section:** | |
+| **Date:** |5/12/2026 | **Batch / Section:** |Slot 26ODJ153 - 26-27-ODD-JR |
 
 ---
 
